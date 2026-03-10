@@ -1,0 +1,55 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+html,body{
+  height: 100%;
+  width:100%;
+}
+button{
+    padding: 10px;
+    margin: 5px;
+    background: grey;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    font-weight: bold;
+  }
+.box{
+  padding: 10px 20px;
+
+}
+.box h1{
+  padding: 50px 85px;
+  width: fit-content;
+  background-color: chartreuse;
+  font-size: 49px;
+  border-radius: 25px;
+  margin-bottom: 10px;
+}
+.box button{
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 15px;
+  font-weight: bold;
+}
+ #in{
+  background-color: royalblue;
+  color: white;
+  border: none;
+  border-radius: 18px;
+}
+#de{
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 18px;
+}
+#ju{
+  background-color: darkgoldenrod;
+  color: white;
+  border: none;
+  border-radius: 18px;
+}
