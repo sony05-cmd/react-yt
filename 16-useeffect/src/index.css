@@ -1,0 +1,23 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica-neue';
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+button{
+  padding: 20px;
+  font-size: 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  background-color: rgb(85, 85, 230);
+}
+h1{
+  margin-left: 25px;
+  margin-top: 5px;
+}
